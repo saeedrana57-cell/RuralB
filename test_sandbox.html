@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+<div id="meterResult"></div>
+<input type="text" id="meterInput" value="3797031629" />
+<script>
+const fs = require('fs');
+const jsContent = fs.readFileSync('C:\\Users\\dell\\Desktop\\Rana Saeed Nasir\\Rural\\index.html', 'utf8');
+const b64 = jsContent.substring(jsContent.indexOf(\"window.AMI_B64 = '\") + 18, jsContent.indexOf(\"';\", jsContent.indexOf(\"window.AMI_B64 = '\")));
+
+const workbook = XLSX.read(b64, {type: 'base64'});
+let excelData = XLSX.utils.sheet_to_json(workbook.Sheets[workbook.SheetNames[0]], {header: 1, defval: ""});
+
+let input = document.getElementById('meterInput').value.trim().toLowerCase();
+let headers = excelData[1] || [];
+let foundRows = excelData.slice(2).filter(row => {
+    return row.some(cell => String(cell).toLowerCase().includes(input));
+});
+
+console.log('Headers:', headers.length);
+console.log('Found Rows:', foundRows.length);
+</script>
+</body>
+</html>

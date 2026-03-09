@@ -1,0 +1,731 @@
+﻿<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rural Sub Division Sargodha | رورل سب ڈویژن سرگودھا</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <!-- Google Fonts for English -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="logo.jpeg" alt="FESCO Logo" class="logo">
+            </div>
+            <div class="brand">
+                <h1>رورل سب ڈویژن سرگودھا</h1>
+                <h2>Rural Sub Division Sargodha</h2>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="تلاش کریں... (Search)">
+                <button type="button">🔍</button>
+            </div>
+            <div class="contact-top">
+                <p>📞 03701801912</p>
+                <p class="urdu-text" style="font-size: 1.1rem; line-height: 1.2;">📍 جی پی او چوک کچہری روڈ سرگودھا</p>
+            </div>
+        </div>
+        <!-- News Ticker for Staff -->
+        <div class="news-ticker-container">
+            <div class="ticker-label">اہم سٹاف:</div>
+            <div class="ticker-content">
+                <div class="ticker-wrap">
+                    <span class="ticker-item"><strong>فیڈرز نام:</strong> رورل فیڈر، ڈاؤن سٹریم فیڈر، سلکی فیڈر، فاطمہ
+                        جناح فیڈر، ریمونٹ ڈپو فیڈر، اور چرنالی فیڈر</span> •
+                    <span class="ticker-item"><strong>ایس ڈی او:</strong> آصف نعیم</span> •
+                    <span class="ticker-item"><strong>لائن سپرنٹنڈنٹ (Line Superintendents):</strong> حسن نصیر، ضیاء
+                        اللہ
+                        خان، خالد خان، عطاء اللہ گوندل</span> •
+                    <span class="ticker-item"><strong>سپروائزرز:</strong> محمد شاہد (فورمین)، چوہدری خالد محمود (ایکٹنگ
+                        فورمین)</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="officials">
+                <div class="official left">
+                    <img src="SDO.jpeg" alt="SDO Asif Naeem">
+                    <div class="official-info">
+                        <h3>آصف نعیم</h3>
+                        <p>ایس ڈی او (SDO)</p>
+                    </div>
+                </div>
+                <div class="office-address hero-title-box colorful-border-box">
+                    <h2 class="urdu-text"
+                        style="font-size: 4rem; color: #fff; text-shadow: 0 4px 20px rgba(0,0,0,0.9); line-height: 1.8;">
+                        رورل سب ڈویژن<br>سرگودھا</h2>
+                </div>
+                <div class="official right" style="background: transparent; border: none; box-shadow: none;">
+                    <button class="btn union-btn" onclick="openUnionModal()">یونین عہدیدار</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Beautiful Picture Gallery -->
+    <div class="container gallery-container"
+        style="max-width: 1400px; margin: 2rem auto; padding: 0 1rem; position: relative;">
+        <div class="department glass" style="border-top: 4px solid #f43f5e; padding: 2rem; overflow: hidden;">
+            <div class="section-header" style="text-align: center; margin-bottom: 2rem;">
+                <h2 class="urdu-text"
+                    style="color: #f43f5e; font-size: 2.5rem; text-shadow: 0 0 15px rgba(244,63,94,0.4);">تصاویر کی
+                    گیلری</h2>
+                <h3 class="english-cba" style="color: #cbd5e1; font-size: 1.2rem;">Our Visual Board</h3>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="slider-track" id="galleryTrack">
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.09 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.10 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.10 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PMm.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.12 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.14 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.14 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.16 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.17 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.17 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.18 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.55 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.55 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-06 at 12.00.36 AM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-06 at 12.04.36 AM.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.09 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.10 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.10 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.11 PMm.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.12 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.13 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.14 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.14 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.15 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.16 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.17 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.17 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.47.18 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.53 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.54 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.55 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.55 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM (1).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM (2).jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-05 at 11.50.56 PM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-06 at 12.00.36 AM.jpeg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-img-box">
+                        <img src="PIC/WhatsApp Image 2026-03-06 at 12.04.36 AM.jpeg" alt="Gallery Image">
+                    </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Main Content Sections -->
+    <main class="container">
+        <!-- Staff Directory Section -->
+        <section class="department staff-section glass" id="staff">
+            <div class="section-title">
+                <h2>اسٹاف کی تفصیلات (Staff Details)</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <h3>لائن سپرنٹنڈنٹ (Line Superintendents)</h3>
+                    <ul>
+                        <li>حسن نصیر (Hassan Naseer)</li>
+                        <li>ضیاء اللہ خان (Zia Ullah Khan)</li>
+                        <li>خالد خان (Khalid Khan)</li>
+                        <li>عطاء اللہ گوندل (Atta Ullah Gondal)</li>
+                    </ul>
+                </div>
+                <div class="staff-card">
+                    <h3>سپروائزرز (Supervisors)</h3>
+                    <ul>
+                        <li>محمد شاہد، فورمین (Muhammad Shahid, Foreman)</li>
+                        <li>چوہدری خالد محمود، ایکٹنگ فورمین (Chaudhry Khalid Mahmood, Acting Foreman)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Departments Grid -->
+        <section class="departments-grid">
+            <!-- General Section -->
+            <div class="department glass" id="general" onclick="toggleStaff('staff-general')">
+                <div class="dept-icon">🏢</div>
+                <h2>جنرل سیکشن</h2>
+                <h3>General Section</h3>
+                <p>یہ سیکشن دفتری امور اور عمومی انتظامی معاملات کی دیکھ بھال کرتا ہے۔</p>
+                <button class="btn">جنرل سٹاف (General Staff)</button>
+                <div class="staff-table-container" id="staff-general">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>نام (Name)</th>
+                                <th>عہدہ (Designation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">عاصمہ بشیر<br>Asma Bashir</td>
+                                <td>UDC</td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">محمد مصطفی<br>Muhammad Mustafa</td>
+                                <td>لائن مین (Lineman) <br><span class="small-desc">(Looking for Civil suite and LT,HT
+                                        Proposals and Helping person of General Section)</span></td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">شاہد اقبال<br>Shahid Iqbal</td>
+                                <td>نائب قاصد (Naib Qasid)</td>
+                            </tr>
+                            <tr class="highlight-row-4">
+                                <td class="urdu-text fw-bold">محمد عابد رضا<br>Muhammad Abid Raza</td>
+                                <td>پارٹ ٹائم سروسز (Part-Time Services)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Complaint Section -->
+            <div class="department glass" id="complaint" onclick="toggleStaff('staff-complaint')">
+                <div class="dept-icon">⚠️</div>
+                <h2>کمپلینٹ سیکشن</h2>
+                <h3>Complaint Section</h3>
+                <p>بجلی کی فراہمی میں تعطل اور دیگر شکایات کے اندراج کا مرکز۔</p>
+                <button class="btn">کمپلینٹ سٹاف (Complaint Staff)</button>
+                <div class="staff-table-container" id="staff-complaint">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>نام (Name)</th>
+                                <th>عہدہ (Designation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- First Shift -->
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">فرسٹ شفٹ (First Shift)</td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">زاہد اقبال<br>Zahid Iqbal</td>
+                                <td>لائن مین (Lineman) <br><span class="small-desc">(Duty As a Telephon
+                                        Attendent)</span></td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">محمد اعظم<br>Muhammad Azam</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">محمد عاقب جاوید<br>Muhammad Aqib Javed</td>
+                                <td>اسسٹنٹ لائن مین (Assistant Lineman)</td>
+                            </tr>
+
+                            <!-- Second Shift -->
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">سیکنڈ شفٹ (Second Shift)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">امتیاز علی عرف نیازی<br>Imtiaz Ali urf Niazi</td>
+                                <td><br><span class="small-desc">(Duty As a Telephon Attendent)</span></td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">محمد عمران<br>Muhammad Imran</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">محمد مرتضی<br>Muhammad Murtaza</td>
+                                <td>اسسٹنٹ لائن مین (Assistant Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">احمد نواز<br>Ahmad Nawaz</td>
+                                <td>لاری ڈرائیور (Lorry Driver)</td>
+                            </tr>
+
+                            <!-- Third Shift -->
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">تھرڈ شفٹ (Third Shift)</td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">فرحان طارق<br>Farhan Tariq</td>
+                                <td>اسسٹنٹ لائن مین (Assistant Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">رانا محمد طاہر<br>Rana Muhammad Tahir</td>
+                                <td>اسسٹنٹ لائن مین (Assistant Lineman)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Connection & Maintenance Section -->
+            <div class="department glass" id="connection-maintenance">
+                <div class="dept-icon">🔌</div>
+                <h2>کنکشن اور مینٹینینس سیکشن</h2>
+                <h3>Connection & Maintenance Section</h3>
+                <p>نئے کنکشن اور تنصیبات کی دیکھ بھال و مرمت کا کام۔</p>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://fesco.enc.com.pk/" target="_blank" class="btn"
+                        style="text-decoration: none; font-size: 0.9rem;">نیو کنکشن فائل کا کرنٹ سٹیٹس<br>(Current
+                        Status of New Connection File)</a>
+                    <button class="btn" onclick="toggleStaff('staff-connection')">سٹاف (Staff)</button>
+                </div>
+                <div class="staff-table-container" id="staff-connection">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>نام (Name)</th>
+                                <th>عہدہ (Designation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">لائن مین (Linemen)</td>
+                            </tr>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">مستجاب ممتاز<br>Mustajab Mumtaz</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">محمد یاسر<br>Muhammad Yasir</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">محمد عامر<br>Muhammad Aamir</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-4">
+                                <td class="urdu-text fw-bold">رانا سعید ناصر<br>Rana Saeed Nasir</td>
+                                <td>لائن مین (Lineman) <br><span class="small-desc">(Looking for new connection in under
+                                        LS supervision)</span></td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">محمد ہاشم مرتضی<br>Muhammad Hashim Murtaza</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">محمد اظہر حیات<br>Muhammad Azhar Hayat</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">سید ذولقرنین شاہ<br>Syed Zulqarnain Shah</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">عدیل بابر<br>Adeel Babar</td>
+                                <td>اسسٹنٹ لائن مین (ALM)</td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">حافظ انوار الحق<br>Hafiz Anwar-ul-Haq</td>
+                                <td>اسسٹنٹ لائن مین (ALM)</td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">محمد حاکم خان<br>Muhammad Hakim Khan</td>
+                                <td>اسسٹنٹ لائن مین (ALM)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Reading Section -->
+            <div class="department glass" id="reading">
+                <div class="dept-icon">📖</div>
+                <h2>ریڈنگ سیکشن</h2>
+                <h3>Reading Section</h3>
+                <p>میٹر ریڈنگ اور بلنگ کے اعداد و شمار اکٹھا کرنے والا شعبہ۔</p>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://bill.pitc.com.pk/fescobill" target="_blank" class="btn"
+                        style="text-decoration: none; font-size: 0.9rem;">بل چیک کریں<br>(Check Bill)</a>
+                    <a href="https://cp.pitc.com.pk/(S(kec4gokoez5swqf5gl4bydkw))/Second%20Responsive%20Page/HomeDisco.aspx"
+                        target="_blank" class="btn" style="text-decoration: none; font-size: 0.9rem;">CP سسٹم<br>(CP
+                        System)</a>
+                    <button class="btn" onclick="toggleStaff('staff-reading')">ریڈنگ سٹاف (Reading Staff)</button>
+                </div>
+                <div class="staff-table-container" id="staff-reading">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>نام (Name)</th>
+                                <th>عہدہ (Designation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">مدثر زمان<br>Mudassar Zaman</td>
+                                <td><br><span class="small-desc">(Working under supervision of MI)</span></td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">محمد ریاست<br>Muhammad Riyasat</td>
+                                <td><br><span class="small-desc">(Computer Operator and looking other matters of reading
+                                        section)</span></td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">قاسم بشیر<br>Qasim Bashir</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-4">
+                                <td class="urdu-text fw-bold">محمد ظفر<br>Muhammad Zafar</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">محمد ثمر<br>Muhammad Samar</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">عنصر سجاد<br>Ansar Sajjad</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">عدنان حنیف<br>Adnan Hanif</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">محمد افتخار قریشی<br>Muhammad Iftikhar Qureshi</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-4">
+                                <td class="urdu-text fw-bold">وقاص مصطفی<br>Waqas Mustafa</td>
+                                <td>ریڈر (Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">احمد شیر<br>Ahmad Sher</td>
+                                <td>میٹر ریڈر (Meter Reader)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">راحیل کمال سیفی<br>Raheel Kamal Saifi</td>
+                                <td>اے ایل ایم (ALM)</td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">محمد فرمان<br>Muhammad Farman</td>
+                                <td>میٹر ریڈر (Meter Reader)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Recovery & Reconnection Section -->
+            <div class="department glass" id="recovery">
+                <div class="dept-icon">💰</div>
+                <h2>ریکوری اینڈ ری کنکشن سیکشن</h2>
+                <h3>Recovery & Reconnection Section</h3>
+                <p>بقایا جات کی وصولی اور منقطع شدہ کنکشنز کی بحالی۔</p>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://mis.fesco.com.pk/" target="_blank" class="btn"
+                        style="text-decoration: none; font-size: 0.9rem;">MIS چیک کریں<br>(Check MIS)</a>
+                    <a href="https://bill.pitc.com.pk/fescobill" target="_blank" class="btn"
+                        style="text-decoration: none; font-size: 0.9rem;">بل چیک کریں<br>(Check Bill)</a>
+                    <button class="btn" onclick="toggleStaff('staff-recovery')">ریکوری سٹاف (Recovery Staff)</button>
+                </div>
+                <div class="staff-table-container" id="staff-recovery">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>نام (Name)</th>
+                                <th>عہدہ (Designation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">لائن مین اور سٹاف (Linemen &
+                                    Staff)</td>
+                            </tr>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">نذیر حسین جابر<br>Nazir Hussain Jabir</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">محمد راشد<br>Muhammad Rashid</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">شاہجہاں<br>Shahjehan</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-4">
+                                <td class="urdu-text fw-bold">مظہر اقبال<br>Mazhar Iqbal</td>
+                                <td>لائن مین (Lineman)</td>
+                            </tr>
+                            <tr class="highlight-row-5">
+                                <td class="urdu-text fw-bold">محمد طاہر نیازی<br>Muhammad Tahir Niazi</td>
+                                <td>اے ایل ایم (ALM)</td>
+                            </tr>
+                            <tr class="highlight-row-6">
+                                <td class="urdu-text fw-bold">کامران گل<br>Kamran Gul</td>
+                                <td><br><span class="small-desc">(Working on all matters of D&R section)</span></td>
+                            </tr>
+                            <tr class="highlight-row-7">
+                                <td class="urdu-text fw-bold">سید ریحان شاہ<br>Syed Rehan Shah</td>
+                                <td>لائن مین و دیگر سٹاف (Staff)</td>
+                            </tr>
+
+                            <tr class="shift-header">
+                                <td colspan="2" class="urdu-text glowing-text shift-title">بل ڈسٹری بیوٹرز (Bill
+                                    Distributors)</td>
+                            </tr>
+                            <tr class="highlight-row-1">
+                                <td class="urdu-text fw-bold">محمد خالد نصیر<br>Muhammad Khalid Naseer</td>
+                                <td>بل ڈسٹری بیوٹر (Bill Distributor)</td>
+                            </tr>
+                            <tr class="highlight-row-2">
+                                <td class="urdu-text fw-bold">محمد عثمان<br>Muhammad Usman</td>
+                                <td>بل ڈسٹری بیوٹر (Bill Distributor)</td>
+                            </tr>
+                            <tr class="highlight-row-3">
+                                <td class="urdu-text fw-bold">عطاء اللہ سیفی<br>Atta-ullah Saifi</td>
+                                <td>بل ڈسٹری بیوٹر (Bill Distributor)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- AMI Meter Search Section -->
+            <div class="department glass" id="meter-search" style="grid-column: 1 / -1; margin-top: 2rem;">
+                <div class="dept-icon" style="background: rgba(16, 185, 129, 0.2); border-color: #10b981;">🔍</div>
+                <h2 style="color: #10b981;" class="urdu-text">امی میٹر تلاش</h2>
+                <h3 class="urdu-text" style="color: white;">AMI Meter Search</h3>
+                <p class="urdu-text" style="color: #cbd5e1;">اپنا 14 ہندسوں والا AMI میٹر نمبر درج کریں اور اس کی مکمل
+                    معلومات حاصل کریں۔</p>
+
+                <div class="search-box" style="margin: 2rem auto; max-width: 500px;">
+                    <div class="search-bar">
+                        <input type="text" id="meterInput" placeholder="امی میٹر نمبر درج کریں..." class="urdu-text m-0"
+                            style="width: 100%; font-size: 1.2rem;">
+                        <button onclick="searchMeter()" class="search-btn urdu-text">تلاش کریں</button>
+                    </div>
+                    <small id="dataStatus" class="urdu-text"
+                        style="color: #cbd5e1; display: block; margin-top: 1rem; font-size: 0.9rem;">ڈیٹا لوڈ ہو رہا
+                        ہے...</small>
+                </div>
+
+                <div id="meterResult" class="meter-result-container mt-4"
+                    style="display: none; overflow-x: auto; max-width: 100%; border-radius: 12px; max-height: 600px; overflow-y: auto;">
+                    <!-- Results will be injected here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+
+    <!-- Union Officials Modal -->
+    <div id="unionModal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-btn" onclick="closeUnionModal()">&times;</span>
+            <div class="modal-header">
+                <h2 class="urdu-text glowing-text">آل پاکستان واپڈا ہائیڈرو الیکٹرک یونین <span
+                        class="english-cba">(CBA)</span></h2>
+            </div>
+            <div class="union-officials-list">
+                <div class="union-card">
+                    <div class="card-inner">
+                        <span class="official-name urdu-text">چوہدری خالد محمود</span>
+                        <span class="official-title urdu-text">چئیرمین</span>
+                    </div>
+                </div>
+                <div class="union-card">
+                    <div class="card-inner">
+                        <span class="official-name urdu-text">محمد یاسر</span>
+                        <span class="official-title urdu-text">وائس چئیرمین</span>
+                    </div>
+                </div>
+                <div class="union-card">
+                    <div class="card-inner">
+                        <span class="official-name urdu-text">زاہد اقبال جٹ</span>
+                        <span class="official-title urdu-text">جنرل سیکرٹری</span>
+                    </div>
+                </div>
+                <div class="union-card">
+                    <div class="card-inner">
+                        <span class="official-name urdu-text">محمد ظفر</span>
+                        <span class="official-title urdu-text">جوائینٹ سیکرٹری</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Rural Sub Division Sargodha - FESCO. All Rights Reserved.</p>
+        <p>رانا سعید ناصر | رورل سب ڈویژن سرگودھا</p>
+    </footer>
+
+    <script src="excel_data.js"></script>
+    <script src="script.js?v=6"></script>
+</body>
+
+</html>
